@@ -1,2 +1,12 @@
-# opencode-remote-releases
-OpenCode Remote APK releases (public release mirror; source repo stays private)
+# OpenCode Remote — APK releases
+
+Публичное зеркало готовых APK-сборок приложения **OpenCode Remote** (`io.github.mtuldesign.opencoderemote`).
+Исходный код и документация находятся в приватном репозитории `mtul-design/opencode-remote`.
+
+## Установка
+
+1. Скачайте APK из раздела [Releases](../../releases/latest).
+2. Приложение умеет само проверять обновления: «Настройки» → «Обновления» → «Проверить обновления».
+3. Для установки APK из приложения разрешите установку из неизвестных источников для OpenCode Remote.
+
+Релизы подписаны постоянным ключом, поэтому новые версии устанавливаются поверх предыдущих.
